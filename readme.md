@@ -76,5 +76,5 @@ Through extensive **data preprocessing**, **augmentation**, and **model optimiza
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
+   git clone https://github.com/Heatfrost6677/Faulty-Crop-Detection/
    cd <your-repo-name>
